@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 input_a=1 input_b=1),1,1,PASS,Manual four-state logic evaluation; matching HDL testbench case
+T02,Missing input (input_b=X; other controls active),X,X,PASS,Manual four-state logic evaluation; matching HDL testbench case
+T03,Constraint violation (reset=X; other inputs=1),X,X,PASS,Manual four-state logic evaluation; matching HDL testbench case

@@ -1,0 +1,12 @@
+VALIDATION EVIDENCE NOTE
+
+The Verilog testbench contains three executable checks and prints the observed
+output for each case. The CSV records the manually evaluated four-state results.
+
+T01: valid normal input -> expected 1, evaluated output 1.
+T02: input_b is X -> expected X, evaluated output X.
+T03: reset is X (violates the documented binary-input constraint) -> expected X,
+     evaluated output X.
+
+Important: These are logic-evaluation results, not a captured simulator log.
+Run the commands in README.md to generate actual HDL simulator evidence.
